@@ -33,7 +33,7 @@ const Product = () => {
         
       />
       <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
+        <Typography gutterBottom variant="h5" component="div">  
           {pro.title}
         </Typography>
         <Typography variant="body2" sx={{ color: 'text.secondary' }}>
